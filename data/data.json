@@ -1,0 +1,410 @@
+{
+  "navbar": {
+    "logo": {
+      "href": "/",
+      "src": "/assets/ChatBuddy-Logo  1 1.png",
+      "alt": "ChatBuddy AI Logo",
+      "brandName": "ChatBuddy AI"
+    },
+    "navLinks": [
+      {
+        "href": "#features",
+        "label": "Features"
+      },
+      {
+        "href": "#how-it-works",
+        "label": "How it Works"
+      },
+      {
+        "href": "#pricing",
+        "label": "Pricing"
+      },
+      {
+        "href": "#testimonials",
+        "label": "Testimonials"
+      },
+      {
+        "href": "#faq",
+        "label": "FAQ"
+      }
+    ],
+    "cta": {
+      "label": "Try 7-Days Free Trial"
+    }
+  },
+  "hero": {
+    "heading": "Transform Your Conversations with Smart",
+    "headingHighlight": "AI Chatbots!",
+    "description": "Discover the power of ChatBuddy AI - your ultimate personal AI companion designed to enhance communication and supercharge your productivity.",
+    "cta": {
+      "label": "Try 7-Days Free Trial"
+    },
+    "ratingBadges": [
+      {
+        "icon": "/assets/SVG.svg",
+        "alt": "Chrome",
+        "rating": "4.9 / 5.0",
+        "stars": 5,
+        "platform": "On Chrome Store"
+      },
+      {
+        "icon": "/assets/SVG-2.svg",
+        "alt": "Product Hunt",
+        "rating": "4.6 / 5.0",
+        "stars": 5,
+        "platform": "On Product Hunt"
+      }
+    ]
+  },
+  "features": {
+    "heading": "Your All-in-One",
+    "headingHighlight": "AI-Powered Assistant",
+    "headingSuffix": "for Instant Support, Productivity & Automation!",
+    "description": "Chat with all of the best models in one place.",
+    "previewImage": {
+      "src": "/assets/AI writer 1-2.png",
+      "alt": "AI Writer Preview"
+    },
+    "items": [
+      {
+        "id": "chat",
+        "label": "AI chat",
+        "icon": "/assets/Frame.svg",
+        "highlight": true
+      },
+      {
+        "id": "writer",
+        "label": "AI writer",
+        "icon": "/assets/Frame-2.svg",
+        "highlight": false
+      },
+      {
+        "id": "summary",
+        "label": "AI summary",
+        "icon": "/assets/Group.svg",
+        "highlight": false
+      },
+      {
+        "id": "search",
+        "label": "AI search",
+        "icon": "/assets/Frame-3.svg",
+        "highlight": false
+      },
+      {
+        "id": "translator",
+        "label": "AI translator",
+        "icon": "/assets/Frame-4.svg",
+        "highlight": false
+      },
+      {
+        "id": "art",
+        "label": "AI art creator",
+        "icon": "/assets/Frame-5.svg",
+        "highlight": false
+      }
+    ]
+  },
+  "howItWorks": {
+    "heading": "Launch Your",
+    "headingHighlight": "AI Assistant",
+    "headingSuffix": "in Just\n3 Simple Steps",
+    "cta": {
+      "label": "Try 7-Days Free Trial"
+    },
+    "steps": [
+      {
+        "step": "STEP 1",
+        "title": "Sign Up & Set Up",
+        "description": "Create your account and personalize your AI assistant in just a few clicks.",
+        "image": {
+          "src": "/assets/SignUp 1.png",
+          "alt": "Sign Up Preview"
+        }
+      },
+      {
+        "step": "STEP 2",
+        "title": "Train & Customize",
+        "description": "Train your AI with FAQs, workflows, and custom responses, tweaking its tone and style to match your brand or preferences effortlessly.",
+        "image": {
+          "src": "/assets/SignUp 1-2.png",
+          "alt": "Train & Customize Preview"
+        }
+      },
+      {
+        "step": "STEP 3",
+        "title": "Deploy & Automate",
+        "description": "Add ChatBuddy AI to your site, social media, or apps—it instantly answers queries, schedules tasks, boosts productivity, and works 24/7!",
+        "image": {
+          "src": "/assets/Hero-image 2.png",
+          "alt": "Deploy & Automate Preview"
+        }
+      }
+    ]
+  },
+  "whoBenefits": {
+    "heading": "Who Can",
+    "headingHighlight": "Benefit?",
+    "items": [
+      {
+        "icon": "/assets/SVG-4.svg",
+        "title": "Business Owners",
+        "description": "Automate customer interactions & boost efficiency"
+      },
+      {
+        "icon": "/assets/Frame-6.svg",
+        "title": "Customer Support Teams",
+        "description": "Provide instant, AI-driven responses."
+      },
+      {
+        "icon": "/assets/Frame-7.svg",
+        "title": "E-commerce Brands",
+        "description": "Drive sales with AI-powered shopping assistance."
+      },
+      {
+        "icon": "/assets/Frame-8.svg",
+        "title": "Healthcare Providers",
+        "description": "AI for appointment scheduling & patient inquiries."
+      },
+      {
+        "icon": "/assets/Frame-9.svg",
+        "title": "Educators & Coaches",
+        "description": "AI tutors & virtual assistants for students."
+      },
+      {
+        "icon": "/assets/Frame-10.svg",
+        "title": "Intelligent code advisor",
+        "description": "Provides code optimization suggestions based on project context."
+      }
+    ]
+  },
+  "testimonials": {
+    "heading": "See What Our",
+    "headingHighlight": "Users Are Saying!",
+    "ratingBadges": [
+      {
+        "icon": "/assets/SVG.svg",
+        "alt": "Chrome",
+        "rating": "4.9 / 5.0",
+        "stars": 5,
+        "platform": "On Chrome Store"
+      },
+      {
+        "icon": "/assets/SVG-2.svg",
+        "alt": "Product Hunt",
+        "rating": "4.6 / 5.0",
+        "stars": 5,
+        "platform": "On Product Hunt"
+      }
+    ],
+    "items": [
+      {
+        "name": "Hianto Mateus",
+        "rating": 5,
+        "text": "The improvement in my productivity, I won't even comment on. The 5 stars are enough <3. Thank you for existing!",
+        "avatar": "/assets/Hianto Mateus.png"
+      },
+      {
+        "name": "Sarah L.",
+        "rating": 5,
+        "text": "Incredible AI assistant! It has completely transformed the way we handle customer support—faster responses and happier clients!",
+        "avatar": "/assets/Hianto Mateus-2.png"
+      },
+      {
+        "name": "James M.",
+        "rating": 5,
+        "text": "The improvement in my productivity, I won't even comment on. The 5 stars are enough <3. Thank you for existing!",
+        "avatar": "/assets/Hianto Mateus-3.png"
+      },
+      {
+        "name": "Daniel R.",
+        "rating": 5,
+        "text": "The best AI chatbot I've used! It feels natural, adapts quickly, and integrates seamlessly with my platforms.",
+        "avatar": "/assets/Hianto Mateus-4.png"
+      },
+      {
+        "name": "Emily T.",
+        "rating": 5,
+        "text": "A game-changer for my team! We've improved efficiency and customer engagement like never before.",
+        "avatar": "/assets/Hianto Mateus-5.png"
+      },
+      {
+        "name": "Amanda P.",
+        "rating": 5,
+        "text": "I was skeptical at first, but now I can't imagine working without it. 24/7 AI support has been a lifesaver!",
+        "avatar": "/assets/Hianto Mateus-6.png"
+      }
+    ]
+  },
+  "pricing": {
+    "heading": "Flexible",
+    "headingHighlight": "Pricing",
+    "headingSuffix": "for Every Need!",
+    "description": "Choose the perfect plan for your needs—no hidden fees, just powerful AI at your fingertips!",
+    "discountLabel": "41% Annual Discount",
+    "toggleIcon": {
+      "src": "/assets/Background.svg",
+      "alt": "Toggle switch"
+    },
+    "checkIcon": {
+      "src": "/assets/SVG-5.svg",
+      "alt": "check"
+    },
+    "plans": [
+      {
+        "name": "Starter",
+        "description": "Perfect for individuals getting started.",
+        "price": "Free",
+        "period": "",
+        "features": [
+          "Basic AI chatbot functionality",
+          "50 chatbot interactions",
+          "Limited integrations (Website & Messenger)",
+          "Pre-set chatbot templates",
+          "Basic analytics dashboard",
+          "Standard response speed",
+          "Community support",
+          "1 AI bot instance"
+        ],
+        "cta": "Try 7-Days Free Trial",
+        "popular": false
+      },
+      {
+        "name": "Professional",
+        "description": "For professionals and growing teams.",
+        "prefix": "$",
+        "price": "25",
+        "period": "/month",
+        "features": [
+          "Unlimited chatbot interactions",
+          "Omni-channel support",
+          "AI-powered lead generation & automation",
+          "Team collaboration & multi-agent support",
+          "Priority AI response speed",
+          "API access for custom integrations",
+          "Dedicated account manager",
+          "10 AI bot instances"
+        ],
+        "cta": "Try 7-Days Free Trial",
+        "popular": true
+      },
+      {
+        "name": "Business",
+        "description": "For businesses ready to scale.",
+        "prefix": "$",
+        "price": "45",
+        "period": "/month",
+        "features": [
+          "Unlimited chatbot interactions",
+          "Omni-channel support",
+          "AI-powered lead generation & automation",
+          "Team collaboration & multi-agent support",
+          "Priority AI response speed",
+          "API access for custom integrations",
+          "Dedicated account manager",
+          "10 AI bot instances"
+        ],
+        "cta": "Try 7-Days Free Trial",
+        "popular": false
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Frequently",
+    "headingHighlight": "asked\nquestions",
+    "description": "For any unanswered questions, reach out to our support team via contact us page or email. We'll respond with-in a day to assist you.",
+    "expandIcon": {
+      "src": "/assets/SVG-7.svg",
+      "alt": "expand"
+    },
+    "collapseIcon": {
+      "src": "/assets/SVG-6.svg",
+      "alt": "collapse"
+    },
+    "featuredItem": {
+      "question": "What is ChatBuddy AI, and how does it work?",
+      "answer": "ChatBuddy AI is an all-in-one AI-powered assistant designed to automate conversations, provide instant responses, and enhance productivity. It integrates with various platforms like websites, social media, and messaging apps to streamline customer support and task management."
+    },
+    "items": [
+      {
+        "question": "Can I try ChatBuddy AI for free?"
+      },
+      {
+        "question": "What platforms does ChatBuddy AI support?"
+      },
+      {
+        "question": "Can I customize the AI assistant to match my brand?"
+      },
+      {
+        "question": "How secure is my data with ChatBuddy AI?"
+      }
+    ],
+    "cta": {
+      "heading": "Get Started with ChatBuddy AI Today!",
+      "description": "Unlock seamless automation, instant support, and smarter conversations—all in one AI-powered assistant.",
+      "buttonLabel": "Try 7-Days Free Trial",
+      "decorLeft": {
+        "src": "/assets/Background Image-2.png",
+        "alt": ""
+      },
+      "decorRight": {
+        "src": "/assets/Background Image.png",
+        "alt": ""
+      },
+      "decorMobile": {
+        "src": "/assets/Background Image 3.png",
+        "alt": ""
+      }
+    }
+  },
+  "footer": {
+    "logo": {
+      "src": "/assets/Chatflow AI 1.png",
+      "alt": "ChatBuddy AI Logo",
+      "brandName": "ChatBuddy AI"
+    },
+    "newsletter": {
+      "heading": "Stay updated with our latest news and tips!",
+      "placeholder": "Enter your email",
+      "buttonLabel": "Subscribe"
+    },
+    "copyright": "© 2025 ChatBuddy AI All rights reserved.",
+    "socialLinks": [
+      {
+        "label": "X (Twitter)",
+        "href": "#",
+        "src": "/assets/7T9YWMusvVWnzuaA2uqNMPertY.svg.svg",
+        "alt": "X (Twitter)"
+      },
+      {
+        "label": "TikTok",
+        "href": "#",
+        "src": "/assets/Link → Social Icon.png",
+        "alt": "TikTok"
+      },
+      {
+        "label": "YouTube",
+        "href": "#",
+        "src": "/assets/Link → Social Icon-2.png",
+        "alt": "YouTube"
+      },
+      {
+        "label": "Snapchat",
+        "href": "#",
+        "src": "/assets/Link → Social Icon-3.png",
+        "alt": "Snapchat"
+      },
+      {
+        "label": "Facebook",
+        "href": "#",
+        "src": "/assets/Link → 0GDBHySwySzplUwE7TkY7ASwO4s.png.png",
+        "alt": "Facebook"
+      },
+      {
+        "label": "LinkedIn",
+        "href": "#",
+        "src": "/assets/3vdzRTYV1XV6UUX6QKcsDIfU.svg.svg",
+        "alt": "LinkedIn"
+      }
+    ]
+  }
+}

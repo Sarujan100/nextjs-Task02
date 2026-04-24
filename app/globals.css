@@ -1,0 +1,299 @@
+/* ============================================================
+   GLOBAL STYLES — ChatBuddy AI
+   Tailwind CSS v4 · No tailwind.config.js needed
+   All design tokens are defined here via CSS variables + @theme
+   ============================================================ */
+
+@import 'tailwindcss';
+
+/* ── Dark mode variant ── */
+@custom-variant dark (&:is(.dark *));
+
+
+/* ============================================================
+   1. DESIGN TOKENS — Light Mode (default)
+   ============================================================ */
+:root {
+
+  --gradient-hero: linear-gradient(180deg, #FFF 34.08%, #EEF7FF 56.94%, #BCE3FF 89.79%);
+  --shadow-blue: 8px 8px 20px rgba(59, 130, 246, 0.80);
+
+  --color-google: #4285F4;
+  --radius-card: 24px;
+  --border-light: rgba(0, 0, 0, 0.03);
+  --bg-muted-light: rgba(84, 92, 102, 0.04);
+  --yellow-400: #FFAB00;
+  --primary-500: #4078BF;
+  --gray-700: #545C66;
+  --rounded-pill: 300px;
+  --shadow-soft: 0 4px 20px 0 rgba(60, 60, 67, 0.10);
+
+  --font-urbanist: 'Urbanist', sans-serif;
+
+  /* ── Core surfaces ── */
+  --background: oklch(1 0 0);
+  /* white */
+  --foreground: oklch(0.145 0 0);
+  /* near-black text */
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+
+  /* ── Primary (Brand Blue) scale ── */
+  --primary-100: #D9E4F2;
+  /* soft blue tint */
+  --primary-400: #4F7DF3;
+  /* darker brand blue */
+
+  /* Semantic aliases used by shadcn components */
+  --primary: #4F7DF3;
+  --primary-foreground: #FFFFFF;
+
+  /* ── Brand shortcuts ── */
+  --brand: #4F7DF3;
+  /* = primary-400 */
+  --brand-light: #EBEEFF;
+  /* = primary-100 */
+  --brand-dark: #3B5DC9;
+  /* = primary-500 */
+
+  /* ── Gray / Neutral palette ── */
+  --gray-50: #F1F3F4;
+  /* lightest background */
+  --gray-100: #F3F4F6;
+  --gray-warm: #F8F4F1;
+  /* warm off-white */
+  --gray-200: #E5E7EB;
+  /* borders / dividers */
+  --gray-250: #E8EAED;
+  /* slightly darker border */
+  --gray-300: #D1D5DB;
+  --gray-400: #BDC1C6;
+  --gray-500: #9CA3AF;
+  /* placeholder text */
+  --gray-600: #6B7280;
+  /* muted body text */
+  --gray-700: #545C66;
+  /* secondary text */
+  --gray-800: #374151;
+  /* headings */
+  --gray-900: #20262E;
+  /* dark nav / footer bg */
+  --near-black: #101010;
+  --dark-warm: #120A0B;
+  /* warm near-black */
+
+  /* ── Semantic colour tokens ── */
+  --color-success: #10B981;
+  /* green  */
+  --color-warning: #FFAB00;
+  /* amber  */
+  --color-error: #FF6153;
+  /* coral  */
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+
+  /* ── Google brand (for OAuth buttons) ── */
+  --google-green-1: #1E8E3E;
+  --google-green-2: #34A853;
+  --google-red-1: #D93025;
+  --google-red-2: #EA4335;
+  --google-yellow-1: #FBBC04;
+  --google-yellow-2: #FCC934;
+  --google-blue: #51B6FF;
+
+  /* ── Gradients (reusable) ── */
+  --gradient-green: linear-gradient(135deg, #1E8E3E, #34A853);
+  --gradient-red: linear-gradient(135deg, #D93025, #EA4335);
+  --gradient-yellow: linear-gradient(135deg, #FBBC04, #FCC934);
+  --gradient-dark: linear-gradient(135deg, #374151, #121928);
+  --gradient-sky: linear-gradient(160deg, #FFFFFF, #EEF7FF, #BCE3FF);
+  --gradient-blue: linear-gradient(160deg, #FFFFFF, #EEF8FF 80%, #51B6FF 50%);
+  --gradient-brand: linear-gradient(135deg, #4F7DF3, #3B5DC9);
+
+
+
+  /* ── Opacity variants (use Tailwind /opacity modifier or these) ── */
+  --overlay-black-3: rgba(0, 0, 0, 0.03);
+  --overlay-black-10: rgba(0, 0, 0, 0.10);
+  --overlay-dark-20: rgba(18, 10, 11, 0.20);
+  --overlay-dark-60: rgba(18, 10, 11, 0.60);
+  --overlay-gray-4: rgba(84, 92, 102, 0.04);
+  --overlay-warm-20: rgba(248, 244, 241, 0.20);
+
+  /* ── shadcn component tokens ── */
+  --secondary: #F1F3F4;
+  --secondary-foreground: #20262E;
+  --muted: #F1F3F4;
+  --muted-foreground: #6B7280;
+  --accent: #EBEEFF;
+  --accent-foreground: #4F7DF3;
+  --destructive: #EA4335;
+  --destructive-foreground: #D93025;
+  --border: #E5E7EB;
+  --input: #E5E7EB;
+  --ring: #4F7DF3;
+
+  /* ── Border radius base ── */
+  --radius: 0.625rem;
+
+  /* ── Chart tokens (shadcn charts) ── */
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+
+  /* ── Sidebar tokens (shadcn sidebar) ── */
+  --sidebar: #F1F3F4;
+  --sidebar-foreground: #20262E;
+  --sidebar-primary: #4F7DF3;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #EBEEFF;
+  --sidebar-accent-foreground: #4F7DF3;
+  --sidebar-border: #E5E7EB;
+  --sidebar-ring: #9CA3AF;
+}
+
+
+
+
+/* ============================================================
+   3. TAILWIND v4 THEME MAPPING
+   Maps CSS variables → Tailwind utility classes
+   e.g. --color-brand → `bg-brand`, `text-brand`, `border-brand`
+   ============================================================ */
+@theme inline {
+  --background-image-hero: var(--gradient-hero);
+  --shadow-blue: var(--shadow-blue);
+
+  --radius-card: 24px;
+  --border-light: rgba(0, 0, 0, 0.03);
+  --bg-muted-light: rgba(84, 92, 102, 0.04);
+  /* Typography */
+  --font-sans: 'Inter', 'Geist', 'Geist Fallback', sans-serif;
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback', monospace;
+
+  --font-urbanist: var(--font-urbanist);
+
+  /* ── Brand scale ── */
+  --color-brand: var(--brand);
+  --color-brand-light: var(--brand-light);
+  --color-brand-dark: var(--brand-dark);
+  --color-primary-100: var(--primary-100);
+  --color-primary-400: var(--primary-400);
+
+  --color-primary-500: var(--primary-500);
+
+  /* ── Gray palette ── */
+  --color-gray-50: var(--gray-50);
+  --color-gray-100: var(--gray-100);
+  --color-gray-warm: var(--gray-warm);
+  --color-gray-200: var(--gray-200);
+  --color-gray-250: var(--gray-250);
+  --color-gray-300: var(--gray-300);
+  --color-gray-400: var(--gray-400);
+  --color-gray-500: var(--gray-500);
+  --color-gray-600: var(--gray-600);
+  --color-gray-700: var(--gray-700);
+  --color-gray-800: var(--gray-800);
+  --color-gray-900: var(--gray-900);
+  --color-near-black: var(--near-black);
+  --color-dark-warm: var(--dark-warm);
+
+  /* ── Semantic ── */
+  --color-success: var(--color-success);
+  --color-warning: var(--color-warning);
+  --color-error: var(--color-error);
+
+  /* ── Core shadcn/UI ── */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* ── Shadows ── */
+  --shadow-soft: var(--shadow-soft);
+  /* shadow-soft */
+
+  /* ── Border radius scale ── */
+  --radius-sm: calc(var(--radius) - 4px);
+  /*  6px — rounded-sm */
+  --radius-md: calc(var(--radius) - 2px);
+  /*  8px — rounded-md */
+  --radius-lg: var(--radius);
+  /* 10px — rounded-lg */
+  --radius-xl: calc(var(--radius) + 4px);
+  /* 14px — rounded-xl */
+
+  --radius-pill: var(--rounded-pill);
+  /* 300px — rounded-pill */
+
+  /* ── Charts ── */
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  /* ── Sidebar ── */
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+
+/* ============================================================
+   4. BASE STYLES — Applied globally
+   ============================================================ */
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+
+/* ============================================================
+   5. COMPONENT UTILITIES
+   ============================================================ */
+
+/* Pricing card — left & right (light) */
+.pricing-card-side {
+  border-radius: 16px;
+  background: linear-gradient(180deg, #F3F4F6 0%, #E5E7EB 100%);
+}
+
+/* Pricing card — center / popular (dark) */
+.pricing-card-center {
+  border-radius: 16px;
+  background: linear-gradient(45deg, #111827 0%, #374151 100%);
+  box-shadow: 8px 8px 20px 0 rgba(59, 130, 246, 0.80),
+    0 10px 15px -3px rgba(0, 0, 0, 0.03),
+    0 4px 6px -4px rgba(0, 0, 0, 0.03);
+  backdrop-filter: blur(2px);
+}
