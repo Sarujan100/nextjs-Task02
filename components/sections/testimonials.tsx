@@ -1,4 +1,3 @@
-import { Star } from "lucide-react"
 import siteData from "@/data/data.json"
 
 // ─── Types ────────────────────────────────────────────────────────────────────
@@ -45,20 +44,22 @@ export function Testimonials({
         </div>
 
         {/* Rating Badges */}
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-y-5 sm:gap-x-20 mb-10 md:mb-2.5">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-y-5 sm:gap-x-5 md:gap-x-10 lg:gap-x-20 sm:mb-2 sm:mt-8 md:mt-10 md:mb-2.75 mt-5.25 mb-10.75">
           {ratingBadges.map((badge, i) => (
             <div key={i} className="flex items-center gap-3 px-4 py-3 min-w-[220px]">
-              <div className="flex-shrink-0 h-16 w-16 rounded-xl bg-white rounded-[16px] border border-black/10 flex items-center justify-center">
+              {/* Icon */}
+              <div className="flex-shrink-0 h-16 w-16 bg-white rounded-[16px] border border-black/10 flex items-center justify-center">
                 <img src={badge.icon} alt={badge.alt} />
               </div>
+              {/* Info */}
               <div className="flex flex-col items-start text-start">
-                <div className="flex items-center gap-1.5">
-                  <span className="text-[20px] font-urbanist font-bold leading-[28px] text-gray-900">
+                <div className="flex flex-nowrap items-center justify-start gap-1">
+                  <span className="text-[20px] whitespace-nowrap font-urbanist font-bold leading-[28px] text-gray-900">
                     {badge.rating}
                   </span>
                   <div className="flex items-center gap-0.5">
                     {[...Array(badge.stars)].map((_, s) => (
-                      <Star key={s} className="h-5 w-5 fill-yellow-400 text-yellow-400" />
+                      <img key={s} src="/assets/SVG-3.svg" alt="star" className="" />
                     ))}
                   </div>
                 </div>
@@ -69,7 +70,7 @@ export function Testimonials({
         </div>
 
         {/* Testimonial Cards */}
-        <div className="grid md:grid-cols-3 md:gap-x-5 md:gap-y-10 gap-y-7.5 max-w-6xl mx-auto">
+        <div className="grid sm:grid-cols-2 sm:gap-x-4 sm:gap-y-8 md:grid-cols-3 md:gap-x-5 md:gap-y-10 gap-y-7.5 max-w-6xl mx-auto">
           {items.map((testimonial, index) => (
             <div key={index} className="bg-gray-600/5 rounded-[8px] px-4 pt-4 pb-2">
               <div className="flex items-center gap-3 mb-3">
@@ -82,7 +83,7 @@ export function Testimonials({
               </div>
               <div className="flex items-center mb-3.75">
                 {[...Array(testimonial.rating)].map((_, i) => (
-                  <Star key={i} className="h-5 w-5 fill-yellow-400 text-yellow-400" />
+                  <img key={i} src="/assets/SVG-3.svg" alt="star" className="" />
                 ))}
               </div>
               <p className="text-[16px] text-gray-700 font-urbanist leading-[22px]">

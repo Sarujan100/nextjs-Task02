@@ -292,8 +292,13 @@
 .pricing-card-center {
   border-radius: 16px;
   background: linear-gradient(45deg, #111827 0%, #374151 100%);
-  box-shadow: 8px 8px 20px 0 rgba(59, 130, 246, 0.80),
-    0 10px 15px -3px rgba(0, 0, 0, 0.03),
-    0 4px 6px -4px rgba(0, 0, 0, 0.03);
   backdrop-filter: blur(2px);
+}
+
+
+.card-surface {
+  @apply border;
+  border-radius: 24px;
+  border-color: rgba(0, 0, 0, 0.03);
+  background: rgba(84, 92, 102, 0.04);
 }

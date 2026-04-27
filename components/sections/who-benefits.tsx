@@ -32,10 +32,10 @@ export function WhoBenefits({
           </h2>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 xl:gap-x-12.5 xl:gap-y-16.25 max-w-6xl mx-auto">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-y-4 sm:gap-x-10 sm:gap-y-10 lg:gap-x-12.5 lg:gap-y-16.25 max-w-6xl mx-auto">
           {items.map((benefit, index) => (
-            <div key={index} className="grid px-10 md:px-0 text-center justify-center">
-              <div className="mx-auto w-12 h-12 bg-brand-light rounded-xl flex items-center justify-center mb-2.5">
+            <div key={index} className="flex flex-col items-center px-10 md:px-0 text-center">
+              <div className="w-12 h-12 bg-brand-light rounded-xl flex items-center justify-center mb-2.5">
                 <img src={benefit.icon} alt={benefit.title} />
               </div>
               <h3 className="text-[18px] leading-[28px] font-bold font-urbanist text-black mb-2.5">

@@ -41,21 +41,21 @@ export function HowItWorks({
   const [step1, step2, step3] = steps
 
   return (
-    <section id="how-it-works" className="px-5 xl:px-0 pt-6 pb-16 md:py-30">
+    <section id="how-it-works" className="pl-8.75 pr-8.5 xl:px-0 pt-5.75 pb-16.25 md:py-30">
       <div className="container mx-auto max-w-6xl">
-        <div className="text-center">
-          <h2 className="text-[24px] leading-[30px] tracking-[-1.5px] md:text-[28px] lg:text-[30px] leading-[36px] lg:tracking-[0.3px] font-bold font-urbanist mb-11 md:mb-10 text-balance">
+        <div className="flex text-center justify-center">
+          <h2 className="text-[24px] leading-[30px] tracking-[-1.5px] md:text-[28px] md:leading-[36px] md:tracking-[0.3px] lg:text-[30px] lg:leading-[36px] lg:tracking-[0.3px] font-bold font-urbanist mb-11 md:mb-10">
             {heading}{" "}
             <span className="text-primary-500">{headingHighlight}</span>{" "}
             {headingSuffix.split("\n").map((line, i) =>
-              i === 0 ? line : <span key={i}><br />{line}</span>
+              i === 0 ? line : <span key={i}><span className="hidden sm:inline"><br /></span> {line}</span>
             )}
           </h2>
         </div>
 
         <div className="grid md:grid-cols-2 gap-11 md:gap-6 max-w-7xl mx-auto">
           {/* Step 1 */}
-          <div className="rounded-[24px] border border-black/5 bg-gray-600/5 p-6">
+          <div className="rounded-[24px] card-surface p-6">
             <div className="inline-block text-white font-urbanist text-[14px] md:text-[16px] font-normal leading-[23.8px] bg-primary-500 px-3 py-1 rounded-full mb-2.5">
               {step1.step}
             </div>
@@ -71,7 +71,7 @@ export function HowItWorks({
           </div>
 
           {/* Step 2 */}
-          <div className="rounded-[24px] border border-black/5 bg-gray-600/5 p-6">
+          <div className="rounded-[24px] card-surface p-6">
             <div className="inline-block text-white font-urbanist text-[14px] md:text-[16px] font-normal leading-[23.8px] bg-primary-500 px-3 py-1 rounded-full mb-2.5">
               {step2.step}
             </div>
@@ -88,7 +88,7 @@ export function HowItWorks({
         </div>
 
         {/* Step 3 */}
-        <div className="max-w-7xl mx-auto mt-11 rounded-[24px] border border-black/5 bg-gray-600/5 p-6 md:p-8 flex flex-col gap-10 lg:flex-row items-stretch">
+        <div className="max-w-7xl mx-auto mt-11 rounded-[24px] card-surface p-6 md:p-8 flex flex-col gap-10 lg:flex-row items-stretch">
           <div className="flex-1 md:py-10">
             <div className="inline-block text-white font-urbanist text-[14px] md:text-[16px] font-normal leading-[23.8px] bg-primary-500 px-3 py-1 rounded-full mb-2.5">
               {step3.step}

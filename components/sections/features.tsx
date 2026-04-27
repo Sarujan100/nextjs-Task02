@@ -52,9 +52,8 @@ export function Features({
           {items.map((feature) => (
             <div
               key={feature.id}
-              className={`flex items-center gap-2 px-2 py-2 rounded-full text-[16px] leading-[28px] font-urbanist font-bold md:text-[18px] md:leading-[26px] lg:text-[18px] lg:leading-[28px] ${
-                feature.highlight ? "text-primary-500" : "text-gray-700"
-              }`}
+              className={`flex items-center gap-2 px-2 py-2 rounded-full text-[16px] leading-[28px] font-urbanist font-bold md:text-[18px] md:leading-[26px] lg:text-[18px] lg:leading-[28px] ${feature.highlight ? "text-primary-500" : "text-gray-700"
+                }`}
             >
               <Image src={feature.icon} alt={feature.label} width={25} height={25} />
               {feature.label}

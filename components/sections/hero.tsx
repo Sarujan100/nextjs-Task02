@@ -1,4 +1,3 @@
-import { Star } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { ChatPreview } from "./chat-preview"
 import siteData from "@/data/data.json"
@@ -40,7 +39,7 @@ export function Hero({
   const headingPrefix = heading.replace(headingHighlight, "").trimEnd()
 
   return (
-    <section className="relative overflow-hidden py-10 md:py-12 lg:py-15 bg-hero">
+    <section className="relative overflow-hidden px-6 pt-10 pb-34 md:py-12 lg:py-15 bg-hero">
       <div className="container mx-auto px-0 md:px-6">
         <div className="text-center max-w-4xl mx-auto mb-5">
           <h1 className="text-[36px] leading-[40px] tracking-[0.36px] md:text-[48px] md:leading-[56px] md:tracking-[0.48px] lg:text-[60px] lg:leading-[68px] lg:tracking-[0.6px] font-semibold font-urbanist text-black mb-3 md:mb-5">
@@ -58,7 +57,7 @@ export function Hero({
           </Button>
 
           {/* Rating Badges */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-y-5 sm:gap-x-20 md:mt-5 mt-8">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-y-5 sm:gap-x-5 md:gap-x-10 lg:gap-x-20 md:mt-5 mt-8">
             {ratingBadges.map((badge, i) => (
               <div key={i} className="flex items-center gap-3 px-4 py-3 min-w-[220px]">
                 {/* Icon */}
@@ -67,13 +66,13 @@ export function Hero({
                 </div>
                 {/* Info */}
                 <div className="flex flex-col items-start text-start">
-                  <div className="flex items-center gap-1.5">
-                    <span className="text-[20px] font-urbanist font-bold leading-[28px] text-gray-900">
+                  <div className="flex flex-nowrap items-center justify-start gap-1">
+                    <span className="text-[20px] whitespace-nowrap font-urbanist font-bold leading-[28px] text-gray-900">
                       {badge.rating}
                     </span>
                     <div className="flex items-center gap-0.5">
                       {[...Array(badge.stars)].map((_, s) => (
-                        <Star key={s} className="h-5 w-5 fill-yellow-400 text-yellow-400" />
+                        <img key={s} src="/assets/SVG-3.svg" alt="star" className="" />
                       ))}
                     </div>
                   </div>
@@ -85,7 +84,7 @@ export function Hero({
         </div>
 
         {/* Chat Preview */}
-        <div className="max-w-5xl mx-auto items-center justify-center pb-20 lg:pb-0">
+        <div className="max-w-5xl mx-auto items-center justify-center lg:pb-0">
           <ChatPreview />
         </div>
       </div>

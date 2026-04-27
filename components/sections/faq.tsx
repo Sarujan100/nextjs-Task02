@@ -38,7 +38,7 @@ export function FAQ({
       <div className="container mx-auto px-4 md:px-6">
 
         <div className="grid lg:grid-cols-2 gap-x-28.25 gap-y-10 max-w-7xl mx-auto items-center">
-          <div>
+          <div className="grid lg:text-start lg:justify-start lg:items-start sm:justify-center sm:text-center sm:items-center">
             <h2 className="text-[30px] leading-[30px] tracking-[-1.5px] md:leading-[36px] md:tracking-[0.3px] font-bold font-urbanist text-dark-warm mb-5 md:mb-8 text-balance">
               {heading}{" "}
               <span className="text-primary-500">
@@ -65,7 +65,7 @@ export function FAQ({
                 <img
                   src={openIndex === -1 ? collapseIcon.src : expandIcon.src}
                   alt={openIndex === -1 ? collapseIcon.alt : expandIcon.alt}
-                  className="flex-start"
+                  className={`flex-shrink-0 ${openIndex !== -1 ? 'brightness-0 invert' : ''}`}
                 />
               </button>
               {openIndex === -1 && featuredItem.answer && (
@@ -90,11 +90,12 @@ export function FAQ({
                   <img
                     src={openIndex === index ? collapseIcon.src : expandIcon.src}
                     alt={openIndex === index ? collapseIcon.alt : expandIcon.alt}
+                    className={`flex-shrink-0 ${openIndex === index ? 'brightness-0' : ''}`}
                   />
                 </button>
                 {openIndex === index && faq.answer && (
                   <div className="px-4 pb-4">
-                    <p className="text-sm text-muted-foreground leading-relaxed">{faq.answer}</p>
+                    <p className="text-[16px] leading-[25px] md:leading-[30.6px] font-urbanist font-normal text-gray-700">{faq.answer}</p>
                   </div>
                 )}
               </div>

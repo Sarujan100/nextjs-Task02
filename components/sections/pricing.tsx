@@ -45,10 +45,10 @@ export function Pricing({
           </button>
         </div>
 
-        <div className="grid lg:grid-cols-3 gap-17.5 xl:gap-10 max-w-6xl lg:max-w-6xl sm:max-w-xs mx-auto">
+        <div className="flex flex-col gap-10 sm:flex-row sm:overflow-x-auto sm:snap-x sm:snap-mandatory sm:gap-6 sm:pb-4 lg:grid lg:grid-cols-3 lg:overflow-visible lg:snap-none lg:gap-10 xl:gap-10 max-w-6xl lg:max-w-6xl mx-auto">
           {plans.map((plan, index) =>
             plan.popular ? (
-              <div key={index} className="relative pricing-card-center pt-5 pb-14 px-5 md:p-5 border border-transparent">
+              <div key={index} className="relative pricing-card-center pt-5 pb-14 px-5 md:p-5 sm:min-w-[300px] sm:max-w-[300px] sm:snap-center lg:min-w-0 lg:max-w-none border border-transparent">
                 <div className="absolute top-4 right-4 bg-primary-500 text-white text-[12px] leading-[16px] font-medium font-urbanist px-3 py-1 rounded-full">Recommended Price</div>
                 <div className="text-start mb-3.75">
                   <h3 className="text-[16px] leading-[24px] font-medium font-urbanist text-white mb-3.75 underline">{plan.name}</h3>
@@ -70,7 +70,7 @@ export function Pricing({
                 <Button className="w-full bg-primary-500 hover:bg-primary-400 font-urbanist text-white text-[16px] leading-[28px] font-normal rounded-[100px]">{plan.cta}</Button>
               </div>
             ) : (
-              <div key={index} className="relative pricing-card-side pt-5 pb-14 px-5 md:p-5 border border-transparent">
+              <div key={index} className="relative pricing-card-side pt-5 pb-14 px-5 md:p-5 sm:min-w-[300px] sm:max-w-[300px] sm:snap-center lg:min-w-0 lg:max-w-none border border-transparent">
                 <div className="text-start mb-3.75">
                   <h3 className="text-[16px] leading-[24px] font-medium font-urbanist text-black mb-3.75 underline">{plan.name}</h3>
                   <div className="flex items-baseline justify-start mb-3.75" style={{ borderBottom: "1px dashed var(--white)" }}>

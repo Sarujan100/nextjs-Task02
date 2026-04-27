@@ -326,16 +326,20 @@
     },
     "items": [
       {
-        "question": "Can I try ChatBuddy AI for free?"
+        "question": "Can I try ChatBuddy AI for free?",
+        "answer": "ChatBuddy AI is an all-in-one AI-powered assistant designed to automate conversations, provide instant responses, and enhance productivity. It integrates with various platforms like websites, social media, and messaging apps to streamline customer support and task management."
       },
       {
-        "question": "What platforms does ChatBuddy AI support?"
+        "question": "What platforms does ChatBuddy AI support?",
+        "answer": "ChatBuddy AI is an all-in-one AI-powered assistant designed to automate conversations, provide instant responses, and enhance productivity. It integrates with various platforms like websites, social media, and messaging apps to streamline customer support and task management."
       },
       {
-        "question": "Can I customize the AI assistant to match my brand?"
+        "question": "Can I customize the AI assistant to match my brand?",
+        "answer": "ChatBuddy AI is an all-in-one AI-powered assistant designed to automate conversations, provide instant responses, and enhance productivity. It integrates with various platforms like websites, social media, and messaging apps to streamline customer support and task management."
       },
       {
-        "question": "How secure is my data with ChatBuddy AI?"
+        "question": "How secure is my data with ChatBuddy AI?",
+        "answer": "ChatBuddy AI is an all-in-one AI-powered assistant designed to automate conversations, provide instant responses, and enhance productivity. It integrates with various platforms like websites, social media, and messaging apps to streamline customer support and task management."
       }
     ],
     "cta": {
