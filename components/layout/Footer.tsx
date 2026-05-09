@@ -43,26 +43,26 @@ export function Footer({
   const [email, setEmail] = useState("")
 
   return (
-    <footer className="flex flex-col items-center bg-black w-full max-w-full  mx-auto px-7 pt-5 pb-[71px] md:max-w-none md:flex-row md:px-20 md:pt-8 md:pb-[74px]">
+    <footer className="flex flex-col items-center bg-black w-full max-w-full  mx-auto px-7 pt-5 pb-[71px] sm:px-6 sm:pb-15 sm:max-w-none sm:flex-row xl:px-20 xl:pt-8 xl:pb-[74px]">
       <div className="container mx-auto md:max-w-7xl">
 
         {/* Top Row: Logo (left) + Newsletter (right) */}
-        <div className="flex flex-col md:flex-row items-start justify-between gap-22.75 pb-17.5 md:pb-8.5">
+        <div className="flex flex-col sm:flex-row items-start justify-between gap-22.75 pb-17.5 sm:pb-8.5">
           {/* Logo */}
           <div className="flex items-center gap-2">
             <img src={logo.src} alt={logo.alt} />
-            <span className="text-[18px] md:text-[20px] font-bold font-urbanist leading-normal text-white">
+            <span className="text-[18px] sm:text-[20px] font-bold font-urbanist leading-normal text-white">
               {logo.brandName}
             </span>
           </div>
 
           {/* Newsletter */}
           <div className="flex flex-col items-end gap-2.5">
-            <p className="text-[24px] tracking-[-0.5px] md:text-[16px] text-gray-warm font-bold font-urbanist text-right leading-[33.6px]">
+            <p className="text-[24px] tracking-[-0.5px] sm:text-[16px] text-gray-warm font-bold font-urbanist text-right leading-[33.6px]">
               {newsletter.heading.split("news and tips!")[0]}
-              <br className="hidden md:block" /> news and tips!
+              <br className="hidden sm:block" /> news and tips!
             </p>
-            <div className="relative flex items-center bg-white rounded-full pl-5 pr-3 py-3 w-full md:w-80">
+            <div className="relative flex items-center bg-white rounded-full pl-5 pr-3 py-3 w-full sm:w-80">
               <input
                 type="email"
                 placeholder={newsletter.placeholder}

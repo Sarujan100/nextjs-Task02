@@ -34,10 +34,10 @@ export function FAQ({
   const [openIndex, setOpenIndex] = useState<number | null>(0)
 
   return (
-    <section id="faq" className="pt-6 pb-15 md:py-14 bg-white">
-      <div className="container mx-auto px-4 md:px-6">
+    <section id="faq" className="pt-6 pb-15 px-4 sm:px-6 sm:pb-12 sm:pt-0 md:pb-14 lg:pb-15 xl:py-14 xl:px-52.5 bg-white">
+      <div className="container mx-auto">
 
-        <div className="grid lg:grid-cols-2 gap-x-28.25 gap-y-10 max-w-7xl mx-auto items-center">
+        <div className="grid lg:grid-cols-2 gap-x-28.25 sm:gap-x-18 gap-y-10 max-w-7xl mx-auto items-center">
           <div className="grid lg:text-start lg:justify-start lg:items-start sm:justify-center sm:text-center sm:items-center">
             <h2 className="text-[30px] leading-[30px] tracking-[-1.5px] md:leading-[36px] md:tracking-[0.3px] font-bold font-urbanist text-dark-warm mb-5 md:mb-8 text-balance">
               {heading}{" "}
@@ -104,7 +104,7 @@ export function FAQ({
         </div>
 
         {/* CTA Banner */}
-        <div className="max-w-7xl mx-auto pt-16 md:pt-32.25">
+        <div className="max-w-7xl mx-auto pt-16 sm:pt-12 xl:pt-32.25">
           <div className="relative overflow-hidden rounded-[24px] flex flex-col items-center justify-center text-center bg-primary-500">
             <div className="flex flex-col items-center justify-center relative z-10 max-w-lg mx-auto gap-5 md:gap-3.75 py-22.5 px-3.75">
               <h2 className="text-[24px] md:text-[28px] md:leading-[32px] md:tracking-[-0.5px] lg:text-[30px] lg:leading-[36px] lg:tracking-[0.3px] font-bold font-urbanist text-white leading-[30px] tracking-[-1px]">

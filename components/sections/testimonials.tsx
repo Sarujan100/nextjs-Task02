@@ -35,16 +35,16 @@ export function Testimonials({
   items = testimonialsData.items,
 }: TestimonialsProps) {
   return (
-    <section id="testimonials" className="pt-8 pb-35 md:pt-9.5 md:pb-33">
-      <div className="container mx-auto px-4 md:px-6 xl:px-0 max-w-6xl">
-        <div className="text-center max-w-6xl mx-auto mb-5 md:mb-10">
+    <section id="testimonials" className="pt-8 pb-35 px-4 sm:px-6 sm:pb-12 sm:pt-0 md:pb-14 lg:pb-15 xl:px-67 xl:pt-9.5 xl:pb-33">
+      <div className="container mx-auto max-w-6xl">
+        <div className="text-center max-w-6xl mx-auto mb-5 lg:mb-10">
           <h2 className="text-[24px] leading-[56px] tracking-[-0.9px] md:text-[28px] md:leading-[56px] lg:text-[30px] lg:leading-[36px] md:tracking-[0.3px] font-bold font-urbanist text-center">
             {heading} <span className="text-primary-500">{headingHighlight}</span>
           </h2>
         </div>
 
         {/* Rating Badges */}
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-y-5 sm:gap-x-5 md:gap-x-10 lg:gap-x-20 sm:mb-2 sm:mt-8 md:mt-10 md:mb-2.75 mt-5.25 mb-10.75">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-y-5 sm:gap-x-5 md:gap-x-10 lg:gap-x-20 mb-10 sm:mb-2.75">
           {ratingBadges.map((badge, i) => (
             <div key={i} className="flex items-center gap-3 px-4 py-3 min-w-[220px]">
               {/* Icon */}

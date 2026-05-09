@@ -39,25 +39,25 @@ export function Hero({
   const headingPrefix = heading.replace(headingHighlight, "").trimEnd()
 
   return (
-    <section className="relative overflow-hidden px-6 pt-10 pb-34 md:py-12 lg:py-15 bg-hero">
+    <section className="relative overflow-hidden px-6 pt-10 pb-34 sm:py-12 sm:px-6 md:py-14 lg:py-15 bg-hero">
       <div className="container mx-auto px-0 md:px-6">
         <div className="text-center max-w-4xl mx-auto mb-5">
-          <h1 className="text-[36px] leading-[40px] tracking-[0.36px] md:text-[48px] md:leading-[56px] md:tracking-[0.48px] lg:text-[60px] lg:leading-[68px] lg:tracking-[0.6px] font-semibold font-urbanist text-black mb-3 md:mb-5">
+          <h1 className="text-[34px] leading-[40px] tracking-[0.36px] md:text-[48px] md:leading-[56px] md:tracking-[0.48px] lg:text-[60px] lg:leading-[68px] lg:tracking-[0.6px] font-semibold font-urbanist text-black mb-3 md:mb-5">
             {headingPrefix}{" "}
             <span className="text-primary-500">{headingHighlight}</span>
           </h1>
-          <p className="items-center justify-center text-[16px] leading-[24px] tracking-[0.16px] font-urbanist md:text-[18px] md:leading-[26px] md:tracking-[0.18px] lg:text-[20px] lg:leading-[28px] lg:tracking-[0.2px] text-gray-700 max-w-5xl mx-auto mb-9 md:mb-2.5">
+          <p className="items-center justify-center text-[14px] leading-[24px] tracking-[0.16px] font-urbanist md:text-[18px] md:leading-[26px] md:tracking-[0.18px] lg:text-[20px] lg:leading-[28px] lg:tracking-[0.2px] text-gray-700 max-w-5xl mx-auto mb-9 sm:mb-2.5">
             {description}
           </p>
           <Button
             size="default"
-            className="bg-primary-500 hover:bg-primary-400 text-white rounded-full"
+            className="bg-primary-500 hover:bg-primary-400 text-white rounded-full min-w-[200px]"
           >
             {cta.label}
           </Button>
 
           {/* Rating Badges */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-y-5 sm:gap-x-5 md:gap-x-10 lg:gap-x-20 md:mt-5 mt-8">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-y-5 sm:gap-x-5 md:gap-x-10 lg:gap-x-20 sm:mt-5 mt-8">
             {ratingBadges.map((badge, i) => (
               <div key={i} className="flex items-center gap-3 px-4 py-3 min-w-[220px]">
                 {/* Icon */}

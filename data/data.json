@@ -291,7 +291,7 @@
         "name": "Business",
         "description": "For businesses ready to scale.",
         "prefix": "$",
-        "price": "45",
+        "price": "75",
         "period": "/month",
         "features": [
           "Unlimited chatbot interactions",

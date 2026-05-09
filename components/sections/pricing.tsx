@@ -27,8 +27,8 @@ export function Pricing({
   plans = pricingData.plans,
 }: PricingProps) {
   return (
-    <section id="pricing" className="pt-12.5 pb-31 lg:pt-13.25 lg:pb-25.75 bg-white">
-      <div className="container mx-auto px-4 md:px-6">
+    <section id="pricing" className="pt-12.5 pb-31 px-4 md:px-6 sm:pb-12 sm:pt-0 md:pb-14 lg:pb-15 xl:px-74 xl:pt-13.25 xl:pb-25.75 bg-white">
+      <div className="container mx-auto">
         <div className="text-center mx-auto">
           <h2 className="text-[24px] leading-[56px] tracking-[-0.9px] font-urbanist md:text-[28px] md:leading-[32px] md:tracking-[0.28px] lg:text-[30px] lg:leading-[36px] lg:tracking-[0.3px] font-bold mb-2.5 md:mb-2">
             {heading} <span className="text-primary-500">{headingHighlight}</span> {headingSuffix}

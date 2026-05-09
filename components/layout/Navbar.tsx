@@ -42,7 +42,7 @@ export function Header({
   const [isMenuOpen, setIsMenuOpen] = useState(false)
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95">
+    <header className="">
       <div className="flex items-center justify-between xl:gap-[120px] max-w-7xl mx-auto w-full px-2 py-4">
 
         {/* Logo */}
@@ -70,7 +70,7 @@ export function Header({
 
         {/* Desktop CTA */}
         <div className="hidden lg:flex items-center justify-center gap-2">
-          <Button className="rounded-pill bg-primary-500 shadow-soft">
+          <Button className="rounded-pill bg-primary-500 shadow-soft min-w-[200px]">
             {cta.label}
           </Button>
         </div>

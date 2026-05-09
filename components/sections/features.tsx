@@ -37,7 +37,7 @@ export function Features({
   items = featuresData.items,
 }: FeaturesProps) {
   return (
-    <section id="features" className="flex gap-[63px] pt-[29px] pr-[29px] pb-[30px] pl-[23px] lg:pt-[43px] lg:pb-[108px] items-center xl:pt-[43px] xl:pb-[108px] xl:px-[264px]">
+    <section id="features" className="flex gap-[63px] py-[30px] px-[24px] sm:px-6 sm:py-12 md:py-14 lg:px-6 lg:py-15 items-center xl:pt-[43px] xl:pb-[108px] xl:px-[264px]">
       <div className="container mx-auto max-w-7xl">
         <div className="items-center flex justify-center">
           <h2 className="text-[24px] md:text-[28px] lg:text-[30px] font-bold font-urbanist mb-3 md:mb-10 text-center justify-center leading-[30px]">
@@ -48,7 +48,7 @@ export function Features({
         </div>
 
         {/* Feature Tabs */}
-        <div className="flex flex-wrap justify-center gap-2 md:gap-4 mb-15 md:mb-6">
+        <div className="flex flex-wrap justify-center gap-2 md:gap-4 mb-15 sm:mb-6">
           {items.map((feature) => (
             <div
               key={feature.id}
